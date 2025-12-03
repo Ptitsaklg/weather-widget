@@ -156,7 +156,6 @@ watch(
 }
 
 .settings-content {
-  flex: 1;
   overflow: hidden;
   margin-bottom: 16px;
 }

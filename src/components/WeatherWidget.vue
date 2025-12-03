@@ -83,7 +83,7 @@ async function loadAllCities() {
     await loadCity(userCity);
   } catch (err: any) {
     saveGeoAllowed(false);
-    error.value = err.message || "Unable to detect your location";
+    error.value = err.message || "Unable to detect your location. Enter the city manually";
   }
 
   loading.value = false;
